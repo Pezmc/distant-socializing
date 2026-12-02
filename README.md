@@ -48,6 +48,7 @@ There are many different board game sites where you can play board games online 
 - [BrettspielWelt](http://www.brettspielwelt.de/?nation=en) - 50+ games, including 7 Wonders, Carcassonne, Settlers of Catan
 - [PlayingCards](http://playingcards.io/) - 5+ games, including Cards Against Humanity, Checkers and Go Fish
 - [PlayOk](https://www.playok.com/) - 20+ classic board and card games,  chess, checkers,	backgammon, bridge, hearts
+- [CheckersClub](https://checkersclub.com/) - play American, Spanish, Brazilian and international draughts online with friends; guest play is available without an account
 
 ##### Specific Suggestions
 
